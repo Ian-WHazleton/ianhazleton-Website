@@ -139,6 +139,12 @@ body[data-theme="light"] .brand-mark {
   border-color: rgba(29, 27, 26, 0.06);
 }
 
+body[data-theme="light"] .glow-orb {
+  opacity: 0.55;
+  filter: blur(18px);
+  background: radial-gradient(circle, rgba(184, 139, 93, 0.28), rgba(143, 109, 79, 0.12) 32%, transparent 70%);
+}
+
 .nav-links {
   display: flex;
   align-items: center;
@@ -1019,6 +1025,10 @@ body[data-theme="light"] .service-card {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
+}
+
+.contact-section {
+  padding-top: 22px;
 }
 
 .social-links {
