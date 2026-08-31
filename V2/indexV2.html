@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ian Hazleton | Portfolio</title>
+    <link rel="stylesheet" href="stylesV2.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container navbar">
+        <a href="#" class="brand" aria-label="Ian W Hazleton home">
+          <img
+            class="brand-mark"
+            src="../photography/images/photo1.jpg"
+            alt="Ian W Hazleton logo"
+          />
+          Ian W Hazleton
+        </a>
+
+        <div class="header-actions">
+          <nav class="site-nav nav-links" aria-label="Main navigation">
+            <a href="#">Home</a>
+            <a href="#work" class="active">Projects</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <button type="button" class="theme-toggle" id="themeToggle" aria-label="Toggle light and dark theme">
+            Light mode
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Networking • systems • infrastructure</p>
+            <h1>
+              I’m <span class="gradient-text">Ian W Hazleton</span>
+            </h1>
+            <p>
+              I’m a Computer Information Systems student focused on networking, systems administration,
+              and practical IT infrastructure. I enjoy building dependable technical environments and
+              connecting people around ideas, operations, and technology that actually works.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-primary">View work</a>
+            </div>
+
+            <div class="social-row" aria-label="Professional social links">
+              <a class="social-link" href="https://github.com/Ian-WHazleton" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="social-link" href="https://www.linkedin.com/in/ianhazleton/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a class="social-link" href="mailto:ian@ianhazleton.com">Email</a>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Profile summary">
+            <div class="glow-orb"></div>
+            <div class="profile-panel">
+              <img
+                class="profile-avatar"
+                src="../photography/images/photo1.jpg"
+                alt="Ian Hazleton profile"
+              />
+              <div class="profile-badge">Available for work</div>
+              <ul class="profile-stats">
+                <li>
+                  <span>Focus</span>
+                  <strong>Networking</strong>
+                </li>
+                <li>
+                  <span>Based in</span>
+                  <strong>Denver, CO, USA</strong>
+                </li>
+                <li>
+                  <span>Interests</span>
+                  <strong>Emerging tech</strong>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="work" class="page-section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Featured</p>
+            <h2>Featured projects</h2>
+          </div>
+
+          <div class="project-grid">
+            <article class="project-card has-visual">
+              <div class="project-media" aria-label="Project preview image"></div>
+              <div class="project-card__content">
+                <p class="project-tag">Home lab + infrastructure</p>
+                <h3>Proxmox Home Lab with OMV NAS</h3>
+                <p>
+                  Built a comprehensive virtualized server environment using Proxmox VE and OpenMediaVault
+                  for storage, media, and learning in system administration, virtualization, and hardware
+                  repurposing.
+                </p>
+                <div class="project-badges">
+                  <span>Proxmox</span>
+                  <span>Linux</span>
+                  <span>Virtualization</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card no-visual">
+              <div class="project-card__content">
+                <p class="project-tag">Web + brand presence</p>
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                  Designed and built a responsive portfolio website to showcase technical skills, projects,
+                  and professional identity with a modern dark theme and a clean, accessible front end.
+                </p>
+                <div class="project-badges">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>Responsive Design</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="page-section about">
+        <div class="container about-wrap">
+          <div class="profile-card">
+            <div class="profile-photo" aria-label="Profile illustration"></div>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow">About</p>
+            <h2>Building reliable systems and strong technical foundations.</h2>
+            <p>
+              I’m interested in the practical side of technology: networking, systems administration,
+              infrastructure operations, and the way modern tools make teams more resilient. My work is
+              guided by reliability, curiosity, and the goal of creating solutions that help people move
+              faster with less friction.
+            </p>
+            <p>
+              Whether I’m managing a lab environment, exploring new infrastructure tooling, or building a
+              cleaner digital presence, I enjoy turning technical complexity into clear, usable outcomes.
+            </p>
+
+            <div class="feature-list">
+              <div class="feature-item">
+                <div class="icon-wrap">⚙️</div>
+                <div>
+                  <strong>Systems thinking</strong>
+                  <span>Designing dependable, scalable technical environments.</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="icon-wrap">🌐</div>
+                <div>
+                  <strong>Networking</strong>
+                  <span>Learning how connectivity and infrastructure support real work.</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="icon-wrap">🧩</div>
+                <div>
+                  <strong>Problem solving</strong>
+                  <span>Turning messy requirements into practical, maintainable solutions.</span>
+                </div>
+              </div>
+              <div class="feature-item">
+                <div class="icon-wrap">📈</div>
+                <div>
+                  <strong>Growth</strong>
+                  <span>Constantly improving through hands-on technical projects.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="page-section contact-section">
+        <div class="container">
+          <div class="contact-card">
+            <div>
+              <p class="eyebrow">Let’s connect</p>
+              <h3>Available for internships, IT work, and networking-focused opportunities.</h3>
+            </div>
+            <a href="mailto:ian@ianhazleton.com" class="btn btn-primary">Email me</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 Ian W Hazleton</p>
+        <a href="mailto:ian@ianhazleton.com">ian@ianhazleton.com</a>
+      </div>
+    </footer>
+
+    <script>
+      const root = document.body;
+      const toggleButton = document.getElementById('themeToggle');
+      const savedTheme = localStorage.getItem('themeV2');
+
+      const applyTheme = (theme) => {
+        root.setAttribute('data-theme', theme);
+        toggleButton.textContent = theme === 'dark' ? 'Light mode' : 'Dark mode';
+        toggleButton.setAttribute('aria-label', `Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`);
+      };
+
+      const preferredTheme = savedTheme || 'dark';
+      applyTheme(preferredTheme);
+
+      toggleButton.addEventListener('click', () => {
+        const nextTheme = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        applyTheme(nextTheme);
+        localStorage.setItem('themeV2', nextTheme);
+      });
+    </script>
+  </body>
+</html>
